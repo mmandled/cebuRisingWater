@@ -85,7 +85,7 @@ public final class MainMenuScreen extends ScreenAdapter {
     private void activate(int index) {
         switch (index) {
             case 0:
-                game.setScreen(new TalambanGameScreen(game, !game.isTutorialCompleted()));
+                game.setScreen(new TalambanGameScreen(game, true));
                 break;
             case 1:
                 game.setScreen(new MissionSelectScreen(game));
